@@ -1,0 +1,11 @@
+# SearXNG nur für Local Agent auf diesem Rechner. Der geheime Schlüssel kommt aus SEARXNG_SECRET.
+use_default_settings: true
+general:
+  instance_name: "Lokale Suche"
+search:
+  safe_search: 0
+  default_lang: "auto"
+  formats: [html, json]
+server:
+  limiter: false
+  image_proxy: false

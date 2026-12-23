@@ -1,0 +1,24 @@
+{
+  "name": "local-agent-runtime",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-first, provider-independent agent runtime for code, files and shell.",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run src/main.ts",
+    "start": "bun run src/main.ts",
+    "check": "tsc --noEmit",
+    "cli": "tsx src/main.ts",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.13",
+    "jszip": "^3.10.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "docx": "^9.18.0",
+    "marked": "^18.4.2"
+  }
+}

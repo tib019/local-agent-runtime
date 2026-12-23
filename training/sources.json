@@ -1,0 +1,9 @@
+{
+  "_hinweis": "Beispielquellen für den Korpus, gemeinfreie Texte von Wikisource. 'url' ist eine Text- oder Inhaltsverzeichnis-Seite; bei follow_links=true werden die Kapitel-Links (.htm/.html) im selben Ordner mitgeladen. category ist frei wählbar.",
+  "sources": [
+    {"key": "kant_aufklaerung", "author": "Immanuel Kant", "title": "Beantwortung der Frage: Was ist Aufklärung?", "year": 1784, "category": "beispiel",
+     "url": "https://de.wikisource.org/wiki/Beantwortung_der_Frage:_Was_ist_Aufkl%C3%A4rung%3F?action=render", "follow_links": false},
+    {"key": "kleist_marionettentheater", "author": "Heinrich von Kleist", "title": "Über das Marionettentheater", "year": 1810, "category": "beispiel",
+     "url": "https://de.wikisource.org/wiki/%C3%9Cber_das_Marionettentheater?action=render", "follow_links": false}
+  ]
+}

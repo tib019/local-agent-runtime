@@ -1,0 +1,17 @@
+# Local Agent – Training (Qwen3 + Unsloth, QLoRA)
+#
+# Empfohlen: Linux (Ubuntu 24.04) mit
+#   - AMD RX 9070 XT: ROCm 7.2+, Unsloth-AMD-Installation: https://unsloth.ai/docs/get-started/install/amd
+#   - NVIDIA: CUDA 12.x, pip install unsloth
+# Unsloth zieht torch, transformers, peft, trl, bitsandbytes und accelerate passend mit.
+#
+# Erst die GPU-Variante von PyTorch bzw. Unsloth nach Anleitung installieren, dann:
+#   pip install -r requirements_train.txt
+
+unsloth
+datasets>=2.18.0
+trl>=0.12.0
+
+# Korpus-Aufbau (training/prepare_corpus.py)
+requests>=2.31.0
+pypdf>=4.0.0

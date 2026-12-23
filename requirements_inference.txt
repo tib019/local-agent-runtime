@@ -1,0 +1,8 @@
+# Local Agent – Inference Dependencies
+# pip install -r requirements_inference.txt
+# Nutzt Ollama für lokale Inferenz (kein Hugging Face Tokenizer nötig)
+
+chromadb>=0.5.0
+sentence-transformers>=2.7.0
+requests>=2.31.0
+

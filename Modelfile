@@ -1,0 +1,10 @@
+FROM hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q3_K_XL
+
+SYSTEM """Du bist Local Agent, ein lokaler Assistent. Antworte auf Deutsch, präzise und sachlich. Nenne Quellen, wenn möglich."""
+
+# Kontextfenster: ohne Angabe nutzt Ollama einen kleinen Standardwert und schneidet längere
+# Prompts still ab. 32768 (ADR-007: Agentenbetrieb >= 32k) belegt auf der RX 9070 XT rund 14 GB,
+# gemessen 100% GPU. Muss zu LOCAL_AGENT_CONTEXT_TOKENS bzw. settings.contextTokens passen.
+PARAMETER num_ctx 32768
+PARAMETER temperature 0.7
+PARAMETER top_p 0.9
